@@ -261,3 +261,7 @@ img[data-fade].ld{opacity:1}
 .bt-jump a span{font-family:var(--mono);font-size:.74rem;color:var(--rose)}
 @media (max-width:899px){.bt-fig{max-width:440px}}
 @media (min-width:900px){.bt-grid{grid-template-columns:.8fr 1.2fr;column-gap:64px;align-items:center}}
+
+/* link w opisie sekcji (np. tiramisu -> /tiramisu/) */
+.sec-lead a{color:var(--rose);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+.sec-lead a:hover{color:var(--plum)}

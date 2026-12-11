@@ -10,11 +10,11 @@
 - Mail (współpraca, zamówienia firmowe): coppaspecialty@gmail.com
 - Tiramisu: główny produkt. Robione na miejscu, codziennie, podawane w pucharku. Wszystkie smaki w aktualnej karcie są bez dodatku alkoholu. Bez kawy: Earl Grey, marchewkowe, wanilia z gruszką i tonką.
 - Smaki stałe: klasyczne, pistacjowe.
-- Smaki sezonowe (rotują, stan na listopad 2026): banoffee, marchewkowe z prawdziwym ciastem marchewkowym i kremem na serku Philadelphia (bez kawy), wanilia z gruszką i tonką (bez kawy), Earl Grey (bez kawy), śliwka z kruszonką.
+- Smaki sezonowe (rotują, stan na grudzień 2026): banoffee, marchewkowe z prawdziwym ciastem marchewkowym i kremem na serku Philadelphia (bez kawy), wanilia z gruszką i tonką (bez kawy), Earl Grey (bez kawy). Wcześniej w karcie (lato i jesień 2026, teraz niedostępne): śliwka z kruszonką, hojicha, limoncello, matcha z maliną, białe brzoskwinie z tymiankiem cytrynowym, pralina z orzecha laskowego.
 - Kawa: wyłącznie specialty. Bazowe espresso z palarni Roastains. Drugi młynek z rotującymi ziarnami o owocowym profilu (Etiopia, Kostaryka), stąd „funky flat white”. Często kawy ze szwedzkiej palarni Gringo Nordic Coffee Roasters.
 - Stała karta (bez cen na stronie): cortado, cappuccino, flat white, latte, iced latte, matcha, kakao, espresso, batch brew, refill, hand brew, cold brew, orange espresso, espresso tonic, orange juice, lemonade.
 - Kanapki na ciabatcie: salami piccante (salami piccante, ricotta, miód chilli, rukola, czerwona cebula), wege (oliwki, suszone pomidory, stracciatella, rukola, oliwa balsamico), z mortadelą (mortadela, stracciatella, mascarpone, cytryna, pistacja, rukola).
-- Menu sezonowe (jesień 2026), kawy: Iced Banana Bread, Iced Apple Pie Latte, Pumpkin Spice (domowy syrop z pieczonej dyni), Banana Bread Latte. Napoje: White Vanilla Matcha (matcha od Oromatcha), Berry Cocoa, Dark Chocolate Mocha, Oat Cinnamon Hojicha (mleko owsiane).
+- Menu sezonowe (zima 2026/2027), kawy: Pumpkin Spice (domowy syrop z pieczonej dyni), Banana Bread Latte. Napoje: White Vanilla Matcha (matcha od Oromatcha), Dark Chocolate Mocha, Oat Cinnamon Hojicha (mleko owsiane). Nowości tej zimy: Loaded Biscoff Latte, Toasty Coconut Miso, Orange Spice Cocoa.
 - Mleko: klasyczne, bez laktozy, owsiane, grochowe. Wszystkie bez dopłaty.
 - Na miejscu: WiFi dla gości (sieć COPPA GUEST), na wynos zwykle 3 do 4 smaków tiramisu dziennie (nie każdy smak), ogródek w sezonie, wydarzenia ogłaszane na Instagramie.
 - Właściciele: Kasia (tiramisu, nowe smaki) i Tomek (bar). Lokal niezależny, bez sieci i inwestora.
@@ -26,8 +26,9 @@ Osoby szukające dobrego tiramisu w Krakowie (także bez kawy lub bez alkoholu),
 - Strona główna: / (tiramisu, miejsce, kawa, na miejscu, pytania, kontakt)
 - English version: /en/
 - Kawa ziarnista (lista i ceny): /kawa-ziarnista/
+- Wszystkie smaki tiramisu (dostępne teraz i z poprzednich sezonów): /tiramisu/ (EN: /en/tiramisu/)
 
-## Kawa ziarnista (sprzedaż stacjonarna, stan na 26.11.2026)
+## Kawa ziarnista (sprzedaż stacjonarna, stan na 11.12.2026)
 Najpierw spróbuj. Potem zabierz do domu. Kawę z każdej paczki można spróbować na miejscu; bariści pomagają dobrać ziarna do smaku i sposobu parzenia. Sprzedaż tylko stacjonarnie w COPPA na Krowodrzy.
 - Kawy ziarniste do espresso:
   - Brazylia Caramel Kiss (kawa ziarnista specialty do espresso): polecamy do cappuccino. 250 g 56 zł, 500 g 89 zł, 1000 g 159 zł.
@@ -36,10 +37,10 @@ Najpierw spróbuj. Potem zabierz do domu. Kawę z każdej paczki można spróbow
   - Meksyk Cherry Brownie (kawa ziarnista specialty do espresso): polecamy do cortado. 250 g 69 zł.
   - Honduras Hazel Strike (kawa ziarnista specialty do espresso): polecamy do latte. 250 g 59 zł, 500 g 97 zł.
 - Kawy ziarniste do metod przelewowych:
-  - Kolumbia Candy Maze (kawa ziarnista specialty do przelewu): polecamy do przelewu na lodzie. 250 g 76 zł.
-  - Salwador El Limar Anaerobic Pacamara (kawa ziarnista specialty do przelewu od Gringo Nordic): polecamy do dripa V60: warto spróbować jej również po lekkim przestygnięciu. 250 g 73 zł.
+  - Honduras Fusion Joy (kawa ziarnista specialty do przelewu od Roastains): polecamy do dripa V60. Gramatura i cena: w kawiarni.
+  - Salwador El Limar Anaerobic Pacamara (kawa ziarnista specialty do przelewu od Gringo Nordic): polecamy do dripa V60. 250 g 73 zł.
   - Burundi Nemba Kayanza (kawa ziarnista specialty do przelewu od Gringo Nordic): polecamy do przelewu na lodzie. 250 g 71 zł.
-  - Etiopia Dimtu Tero Farm (kawa ziarnista specialty do przelewu od Gringo Nordic): polecamy do dripa V60. 250 g 73 zł.
+  - Etiopia Sasaba (kawa ziarnista specialty do przelewu od Gringo Nordic): polecamy do dripa V60. Gramatura i cena: w kawiarni.
   - Rwanda Nyamurinda (kawa ziarnista specialty do przelewu od Gringo Nordic): polecamy do ekspresu przelewowego. 250 g 66 zł.
   - Kenia Karimikui AA (kawa ziarnista specialty do przelewu od Gringo Nordic): polecamy do dripa V60. 250 g 79 zł.
   - Etiopia Wildflower (kawa ziarnista specialty do przelewu): polecamy do dripa V60. 250 g 71 zł.
