@@ -168,11 +168,11 @@
     <p class="qr-sub">A drink and a dessert that go well together.</p>
     <div class="pair" id="pair">
       <div class="pair-imgs">
-        <a href="../#zima" data-ev="pair_drink"><img id="pairA" src="../../img/jesien/dark-chocolate-mocha-640.webp" alt="Dark Chocolate Mocha" width="640" height="960" loading="lazy"></a>
-        <a href="../#tiramisu" data-ev="pair_tiramisu"><img id="pairB" src="../../img/tiramisu/klasyczne-640.webp" alt="classic tiramisu" width="640" height="960" loading="lazy"></a>
+        <a href="../#zima" data-ev="pair_drink"><img id="pairA" src="../../img/zima/loaded-biscoff-latte-640.webp" alt="Loaded Biscoff Latte" width="640" height="960" loading="lazy"></a>
+        <a href="../#tiramisu" data-ev="pair_tiramisu"><img id="pairB" src="../../img/tiramisu/biscoff-640.webp" alt="Biscoff tiramisu" width="640" height="960" loading="lazy"></a>
       </div>
-      <p class="pair-name" id="pairName">Dark Chocolate Mocha <span>+</span> classic tiramisu</p>
-      <p class="pair-line" id="pairLine">A double espresso with dessert cocoa and the classic that started COPPA.</p>
+      <p class="pair-name" id="pairName">Loaded Biscoff Latte <span>+</span> Biscoff tiramisu</p>
+      <p class="pair-line" id="pairLine">Biscoff in the cup and in the coppa. Caramel, warm spice and crunchy biscuits, twice over.</p>
       <p class="pair-tag" id="pairTag" hidden></p>
       <div class="pair-cta">
         <a class="btn btn-fill" href="../#zima" data-ev="pair_drink">Drink on the menu</a>
@@ -185,8 +185,8 @@
     <h2>What else to order today</h2>
     <div class="qr-links">
       <a class="qr-link autumn winter" href="../#zima" data-ev="menu_zima"><span class="leaves" aria-hidden="true"><i class="lf0" style="--x:6%;--d:8.5s;--dl:-1.0s;--s:0.9"></i><i class="lf1" style="--x:22%;--d:10s;--dl:-6.0s;--s:0.7"></i><i class="lf2" style="--x:40%;--d:7.5s;--dl:-3.5s;--s:1.0"></i><i class="lf3" style="--x:58%;--d:9.5s;--dl:-8.0s;--s:0.8"></i><i class="lf0" style="--x:74%;--d:8s;--dl:-2.0s;--s:0.75"></i><i class="lf1" style="--x:88%;--d:11s;--dl:-5.0s;--s:0.95"></i></span>
-        <img src="../../img/jesien/pumpkin-spice-640.webp" alt="" width="640" height="960" loading="lazy">
-        <div><b>Winter menu</b><span>Pumpkin spice, mocha, hojicha and new drinks</span></div>
+        <img src="../../img/zima/loaded-biscoff-latte-640.webp" alt="" width="640" height="960" loading="lazy">
+        <div><b>Winter menu</b><span>Biscoff latte, coconut miso, pumpkin spice</span></div>
         <span class="go" aria-hidden="true">›</span>
       </a>
       <a class="qr-link" href="../#tiramisu" data-ev="menu_tiramisu">
@@ -249,7 +249,7 @@
   document.querySelectorAll('[data-ev]').forEach(function (el) { el.setAttribute('data-toodip', pre + el.getAttribute('data-ev')); });
   var ta = document.getElementById('taLink'); if (ta && ta.dataset.href) { ta.href = ta.dataset.href; ta.hidden = false; }
   /* para na dziś: losowa, bez powtórki poprzednio pokazanej */
-  var P = [{"a": "jesien/dark-chocolate-mocha", "an": "Dark Chocolate Mocha", "b": "tiramisu/klasyczne", "bn": "classic tiramisu", "line": "A double espresso with dessert cocoa and the classic that started COPPA.", "tag": ""}, {"a": "jesien/oat-cinnamon-hojicha", "an": "Oat Cinnamon Hojicha", "b": "tiramisu/pistacjowe", "bn": "pistachio tiramisu", "line": "Warming hojicha with cinnamon, and pistachio from the first spoon to the last.", "tag": ""}, {"a": "jesien/pumpkin-spice", "an": "Pumpkin Spice", "b": "tiramisu/marchewkowe", "bn": "carrot cake tiramisu", "line": "Roasted pumpkin, warm spices and carrot cake in a coppa. All of winter on one table.", "tag": ""}, {"a": "jesien/white-vanilla-matcha", "an": "White Vanilla Matcha", "b": "tiramisu/wanilia-gruszka-tonka", "bn": "vanilla, pear and tonka tiramisu", "line": "For those who prefer green to espresso. Vanilla and tonka in the cup and in the coppa.", "tag": "coffee-free pairing"}];
+  var P = [{"a": "zima/loaded-biscoff-latte", "an": "Loaded Biscoff Latte", "b": "tiramisu/biscoff", "bn": "Biscoff tiramisu", "line": "Biscoff in the cup and in the coppa. Caramel, warm spice and crunchy biscuits, twice over.", "tag": ""}, {"a": "jesien/dark-chocolate-mocha", "an": "Dark Chocolate Mocha", "b": "tiramisu/klasyczne", "bn": "classic tiramisu", "line": "A double espresso with dessert cocoa and the classic that started COPPA.", "tag": ""}, {"a": "jesien/oat-cinnamon-hojicha", "an": "Oat Cinnamon Hojicha", "b": "tiramisu/pistacjowe", "bn": "pistachio tiramisu", "line": "Warming hojicha with cinnamon, and pistachio from the first spoon to the last.", "tag": ""}, {"a": "jesien/pumpkin-spice", "an": "Pumpkin Spice", "b": "tiramisu/marchewkowe", "bn": "carrot cake tiramisu", "line": "Roasted pumpkin, warm spices and carrot cake in a coppa. All of winter on one table.", "tag": ""}, {"a": "jesien/white-vanilla-matcha", "an": "White Vanilla Matcha", "b": "tiramisu/wanilia-gruszka-tonka", "bn": "vanilla, pear and tonka tiramisu", "line": "For those who prefer green to espresso. Vanilla and tonka in the cup and in the coppa.", "tag": "coffee-free pairing"}];
   var last = null; try { last = localStorage.getItem('coppaPair'); } catch (e) {}
   var pool = P.filter(function (x) { return x.a !== last; }); if (!pool.length) pool = P;
   var p = pool[Math.floor(Math.random() * pool.length)];
